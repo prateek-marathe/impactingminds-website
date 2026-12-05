@@ -1,4 +1,4 @@
-# Impacting Minds — Website
+# Impacting Minds's Website
 
 A responsive website built with **HTML5**, **CSS3**, **JavaScript**, and **Bootstrap**, featuring a working contact form powered by **Web3Forms**.
 
